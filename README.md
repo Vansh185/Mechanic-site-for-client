@@ -1,1 +1,1 @@
-# Mechanic-site-for-client
+This site is for mechanics in which the customer can book appointment for their bike servicing and many more works. It provide a clear user interface and easily user can use it. after booking done by customer all the details regarding customer bike and mobile number will send to a mechanic whatsapp number. 
