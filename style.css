@@ -1,0 +1,636 @@
+/* =========================
+   MOTOFIX - MAIN DESIGN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f4f4f4;
+    color: #171717;
+}
+
+:root {
+    --orange: #ff642d;
+    --black: #111111;
+    --dark: #1c1c1c;
+    --grey: #777777;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #111;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--orange);
+}
+
+.logo small {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #aaa;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.nav-btn {
+    background: var(--orange);
+    padding: 12px 18px;
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    background: #171717;
+    color: white;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tag,
+.section-heading span,
+.workshop-text > span,
+.booking-info > span {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(55px, 6vw, 82px);
+    line-height: .95;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-content p {
+    color: #c2c2c2;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 15px 22px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.primary-btn {
+    background: var(--orange);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #e94c17;
+}
+
+.secondary-btn {
+    border: 1px solid #777;
+    color: white;
+}
+
+.secondary-btn:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: -20px;
+    background: var(--orange);
+    color: white;
+    padding: 18px 25px;
+}
+
+.image-label strong {
+    display: block;
+    font-size: 27px;
+}
+
+.image-label span {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* STATS */
+
+.stats {
+    background: var(--orange);
+    padding: 35px 7%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stats h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 36px;
+    color: white;
+}
+
+.stats p {
+    color: #fff0e9;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* GENERAL SECTION */
+
+.section-padding {
+    padding: 85px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--grey);
+    line-height: 1.7;
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-bottom-color: var(--orange);
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.service-card span {
+    display: block;
+    margin-top: 20px;
+    font-size: 11px;
+    color: var(--orange);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* WORKSHOP BANNER */
+
+.workshop-banner {
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,.92),
+        rgba(0,0,0,.65)
+    ),
+    url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1400")
+    center/cover;
+
+    padding: 90px 10%;
+    color: white;
+}
+
+.workshop-text {
+    max-width: 550px;
+}
+
+.workshop-text h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 58px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.workshop-text p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* PRICING */
+
+.pricing {
+    background: #eeeeee;
+}
+
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.price-card {
+    position: relative;
+    background: white;
+    padding: 30px 22px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: .3s;
+}
+
+.price-card:hover {
+    transform: translateY(-7px);
+}
+
+.package-type {
+    font-size: 11px;
+    color: var(--orange);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.price-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.price-card h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 40px;
+    margin-bottom: 22px;
+    color: var(--orange);
+}
+
+.price-card p {
+    font-size: 13px;
+    color: #666;
+    margin: 15px 0;
+}
+
+.price-card button {
+    background: var(--orange);
+    color: white;
+    padding: 13px;
+    border: none;
+    width: 100%;
+    margin-top: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* PREMIUM PACKAGE */
+
+.price-card.popular {
+    background: #171717;
+    color: white;
+    border: 2px solid var(--orange);
+}
+
+.price-card.popular h3,
+.price-card.popular p {
+    color: white;
+}
+
+.price-card.popular h2 {
+    color: var(--orange);
+}
+
+.popular-label {
+    display: block;
+    background: var(--orange);
+    color: white;
+    padding: 7px;
+    margin: -30px -22px 25px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.price-note {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+/* BOOKING */
+
+.booking {
+    background: #171717;
+    color: white;
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.booking-info h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 57px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.booking-info h2 strong {
+    color: var(--orange);
+}
+
+.booking-info > p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.booking-detail {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+    align-items: center;
+}
+
+.booking-detail > span {
+    font-size: 28px;
+}
+
+.booking-detail h4 {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.booking-detail p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* FORM */
+
+.booking-form {
+    background: white;
+    color: #171717;
+    padding: 35px;
+}
+
+.booking-form h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.booking-form form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: var(--orange);
+}
+
+.booking-form textarea {
+    grid-column: 1 / -1;
+    resize: vertical;
+}
+
+.booking-form button {
+    grid-column: 1 / -1;
+    padding: 15px;
+    background: var(--orange);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#message {
+    color: #188b45;
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b0b0b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #999;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+/* TABLET */
+
+@media(max-width: 1000px) {
+
+    .price-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid,
+    .price-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workshop-text h2 {
+        font-size: 45px;
+    }
+
+    .booking-info h2 {
+        font-size: 45px;
+    }
+
+    .booking-form {
+        padding: 22px;
+    }
+
+    .booking-form form {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-form textarea,
+    .booking-form button {
+        grid-column: 1;
+    }
+
+    .section-padding {
+        padding: 60px 5%;
+    }
+
+}
